@@ -1,0 +1,42 @@
+{
+  "ver": "1.0.0",
+  "rules": [
+    {
+      "icon": "scriptkill_role.png",
+      "title": "角色选择",
+      "text": "每位玩家选择一个角色，了解自己的背景故事和秘密任务。"
+    },
+    {
+      "icon": "scriptkill_read.png",
+      "title": "剧本阅读",
+      "text": "阅读剧本，了解故事背景、人物关系和关键线索。"
+    },
+    {
+      "icon": "scriptkill_search.png",
+      "title": "搜证环节",
+      "text": "在规定时间内搜索证据，寻找线索指认真凶。"
+    },
+    {
+      "icon": "scriptkill_discuss.png",
+      "title": "讨论推理",
+      "text": "玩家互相讨论，分析证据，推理案件真相。"
+    },
+    {
+      "icon": "scriptkill_vote.png",
+      "title": "投票指认",
+      "text": "最终投票指认真凶，系统公布真相和结果。"
+    }
+  ],
+  "tips": [
+    {
+      "icon": "scriptkill_detective_tip.png",
+      "title": "推理技巧",
+      "text": "注意细节，分析动机，建立时间线，寻找矛盾点。"
+    },
+    {
+      "icon": "scriptkill_actor_tip.png",
+      "title": "表演技巧",
+      "text": "入戏演绎角色，隐藏自己的秘密，误导他人判断。"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ver": "1.0.0",
+  "rules": [
+    {
+      "icon": "drawguess_role.png",
+      "title": "角色分配",
+      "text": "一名玩家担任画家，其他玩家担任猜词者。"
+    },
+    {
+      "icon": "drawguess_word.png",
+      "title": "词语分配",
+      "text": "系统随机分配词语给画家，猜词者看不到词语。"
+    },
+    {
+      "icon": "drawguess_draw.png",
+      "title": "绘画环节",
+      "text": "画家在规定时间内画出词语内容，不能写文字。"
+    },
+    {
+      "icon": "drawguess_guess.png",
+      "title": "猜测环节",
+      "text": "猜词者根据画作猜测词语，可随时提交答案。"
+    },
+    {
+      "icon": "drawguess_score.png",
+      "title": "得分计算",
+      "text": "结对得分，根据速度和准确度计算分数。"
+    }
+  ],
+  "tips": [
+    {
+      "icon": "drawguess_drawer_tip.png",
+      "title": "绘画技巧",
+      "text": "抓住特征，简化图形，用符号代替细节。"
+    },
+    {
+      "icon": "drawguess_guesser_tip.png",
+      "title": "猜测技巧",
+      "text": "联想相关词语，观察细节，结合语境猜测。"
+    }
+  ]
+}

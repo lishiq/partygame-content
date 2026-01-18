@@ -1,0 +1,42 @@
+{
+  "ver": "1.0.0",
+  "rules": [
+    {
+      "icon": "undercover_role.png",
+      "title": "角色分配",
+      "text": "系统随机分配角色：多数玩家为平民，1-2名玩家为卧底。"
+    },
+    {
+      "icon": "undercover_word.png",
+      "title": "词语发放",
+      "text": "平民获得相同词语，卧底获得相似但不同的词语，双方都不知道对方的具体词语。"
+    },
+    {
+      "icon": "undercover_speak.png",
+      "title": "发言环节",
+      "text": "每轮玩家依次描述自己拿到的词语，不能直接说出词语本身。"
+    },
+    {
+      "icon": "undercover_vote.png",
+      "title": "投票环节",
+      "text": "发言结束后，所有玩家投票选出最像卧底的人，得票最多者出局。"
+    },
+    {
+      "icon": "undercover_win.png",
+      "title": "胜利条件",
+      "text": "平民目标：找出所有卧底；卧底目标：存活到最后或人数与平民相同。"
+    }
+  ],
+  "tips": [
+    {
+      "icon": "undercover_civilian_tip.png",
+      "title": "平民技巧",
+      "text": "描述要具体但留有余地，观察他人描述细节，寻找矛盾点。"
+    },
+    {
+      "icon": "undercover_undercover_tip.png",
+      "title": "卧底技巧",
+      "text": "发言模仿平民，不轻易质疑他人，关键时刻转移怀疑目标。"
+    }
+  ]
+}

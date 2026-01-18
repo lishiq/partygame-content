@@ -1,0 +1,14 @@
+{
+  "ver": "1.0.2",
+  "scripts": [
+    {
+      "id": "001",
+      "title": "月蚀之馆",
+      "playerCount": 6,
+      "difficulty": 4,
+      "estimatedTime": 240,
+      "cover": "scriptkill/script_001/cover.png",
+      "json": "scriptkill/script_001/script_001.json"
+    }
+  ]
+}

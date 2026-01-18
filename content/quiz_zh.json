@@ -1,0 +1,42 @@
+{
+  "ver": "1.0.0",
+  "rules": [
+    {
+      "icon": "quiz_type.png",
+      "title": "题目类型",
+      "text": "包含历史、科学、文化、娱乐等多种类型题目。"
+    },
+    {
+      "icon": "quiz_time.png",
+      "title": "答题时间",
+      "text": "每道题目有固定答题时间，超时无法作答。"
+    },
+    {
+      "icon": "quiz_mode.png",
+      "title": "答题方式",
+      "text": "所有玩家同时答题，答案正确得分，错误不得分。"
+    },
+    {
+      "icon": "quiz_rank.png",
+      "title": "得分排名",
+      "text": "根据答题正确率和速度计算得分，实时排名。"
+    },
+    {
+      "icon": "quiz_win.png",
+      "title": "胜利条件",
+      "text": "题目全部答完后，得分最高者获胜。"
+    }
+  ],
+  "tips": [
+    {
+      "icon": "quiz_knowledge_tip.png",
+      "title": "知识储备",
+      "text": "广泛涉猎各领域知识，关注时事热点。"
+    },
+    {
+      "icon": "quiz_time_tip.png",
+      "title": "时间管理",
+      "text": "合理分配时间，不确定的题目先跳过。"
+    }
+  ]
+}
